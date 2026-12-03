@@ -1,0 +1,32 @@
+[project]
+name = "pg-sync-bench"
+version = "0.1.0"
+description = "Commit-to-correct-result benchmark for Postgres change streams into ClickHouse."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = [
+  "clickhouse-connect>=0.8.0",
+  "psycopg[binary]>=3.2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/ClickHouse/pg-sync-bench"
+Repository = "https://github.com/ClickHouse/pg-sync-bench"
+Issues = "https://github.com/ClickHouse/pg-sync-bench/issues"
+
+[project.scripts]
+pg-sync-bench = "pg_sync_bench.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["pg_sync_bench*"]

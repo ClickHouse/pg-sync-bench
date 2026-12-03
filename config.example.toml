@@ -1,0 +1,23 @@
+# Optional TOML configuration alternative to .env.
+# Copy to config.toml (gitignored) and pass --config config.toml, or leave it at ./config.toml.
+# Environment variables and .env override empty values here; shell env vars always win.
+
+[postgres]
+host = ""
+port = 5432
+user = "postgres"
+password = ""
+database = "postgres"
+sslmode = "require"
+
+[clickhouse]
+# Bare hostname or https://host:8443 URL
+host = ""
+port = 8443
+user = "default"
+password = ""
+database = "default"
+secure = true
+orders_table = "public_orders"
+order_items_table = "public_order_items"
+pending_orders_table = "public_pending_orders"
