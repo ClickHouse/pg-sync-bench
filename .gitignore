@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+results/
+output/
+config.toml
+.env
+.env.*
+!.env.example
+.DS_Store
